@@ -21,7 +21,8 @@
       "description": "Build Launcher",
       "dependencies": [
         {
-          "name": "qtbase"
+          "name": "qtbase",
+          "features": ["windeployqt"]
         }
       ]
     }
