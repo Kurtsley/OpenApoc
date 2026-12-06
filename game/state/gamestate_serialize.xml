@@ -1440,6 +1440,7 @@
     <member>top_speed</member>
     <member>health</member>
     <member>crash_health</member>
+	<member>canRecoverUfo</member>
     <member>weight</member>
     <member>armour</member>
     <member>passengers</member>

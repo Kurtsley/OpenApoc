@@ -305,6 +305,7 @@ class VehicleType : public StateObject<VehicleType>
 
 	Type type = Type::Flying;
 	bool isGround() const;
+	bool canRecoverUfo = true;
 
 	UString name;
 	StateRef<Organisation> manufacturer;

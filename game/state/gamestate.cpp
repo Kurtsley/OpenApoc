@@ -197,6 +197,11 @@ void GameState::initState()
 			}
 			vehicle->strategyImages = city_common_image_list->strategyImages;
 			vehicle->setupMover();
+
+			if (vehicle->type->isGround())
+			{
+				vehicle->type->canRecoverUfo = false;
+			}
 		}
 		for (auto &p : c.second->projectiles)
 		{

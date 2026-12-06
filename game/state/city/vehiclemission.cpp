@@ -3093,8 +3093,13 @@ void VehicleMission::takePositionNearPortal(GameState &state, Vehicle &v)
 bool VehicleMission::canRecoverVehicle(const GameState &state, const Vehicle &v,
                                        const Vehicle &target)
 {
-	// Ground can't recover
-	if (v.type->isGround())
+	// Only canRecoverUfo type can recover
+	if (!v.type->canRecoverUfo)
+	{
+		return false;
+	}
+	// Only ATV ground vehicles can recover
+	if (v.type->isGround() && v.type->type != VehicleType::Type::ATV)
 	{
 		return false;
 	}
